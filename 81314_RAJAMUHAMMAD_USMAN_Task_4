@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int students;
+    float FeePerStudent, totalFee;
+
+    cout << "Enter total number of students: ";
+    cin >> students;
+
+    cout << "Enter Fee per student: ";
+    cin >> FeePerStudent;
+
+    totalFee = students * FeePerStudent;
+
+    cout << "Total Fee collected: " << totalFee << endl;
+
+    return 0;
+}

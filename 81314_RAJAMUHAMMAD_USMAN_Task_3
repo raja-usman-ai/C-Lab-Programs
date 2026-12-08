@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    float miles, km;
+
+    cout << "Enter distance in miles: ";
+    cin >> miles;
+
+    km = miles * 1.069;
+
+    cout << miles << " miles = " << km << " kilometres" << endl;
+
+    return 0;
+}
